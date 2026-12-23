@@ -1,176 +1,27 @@
 {
-  "updated_at": "2026-12-22T20:30:55.969643+01:00",
+  "updated_at": "2026-12-23T12:56:51.797427+01:00",
   "solar": null,
-  "current_price": 4.9349,
+  "current_price": 4.0973,
   "today": {
-    "date": "2026-12-22",
-    "hours": [
-      {
-        "hour": 0,
-        "price": 3.5844,
-        "cloudcover": 100,
-        "temperature": 5.9
-      },
-      {
-        "hour": 1,
-        "price": 3.5707,
-        "cloudcover": 100,
-        "temperature": 5.9
-      },
-      {
-        "hour": 2,
-        "price": 3.5751,
-        "cloudcover": 100,
-        "temperature": 5.9
-      },
-      {
-        "hour": 3,
-        "price": 3.6516,
-        "cloudcover": 100,
-        "temperature": 5.8
-      },
-      {
-        "hour": 4,
-        "price": 3.6589,
-        "cloudcover": 100,
-        "temperature": 5.9
-      },
-      {
-        "hour": 5,
-        "price": 3.7386,
-        "cloudcover": 100,
-        "temperature": 6.1
-      },
-      {
-        "hour": 6,
-        "price": 4.1017,
-        "cloudcover": 100,
-        "temperature": 5.8
-      },
-      {
-        "hour": 7,
-        "price": 4.606,
-        "cloudcover": 100,
-        "temperature": 5.9
-      },
-      {
-        "hour": 8,
-        "price": 4.9383,
-        "cloudcover": 100,
-        "temperature": 6.1
-      },
-      {
-        "hour": 9,
-        "price": 4.7226,
-        "cloudcover": 100,
-        "temperature": 6.0
-      },
-      {
-        "hour": 10,
-        "price": 4.4799,
-        "cloudcover": 100,
-        "temperature": 6.2
-      },
-      {
-        "hour": 11,
-        "price": 4.3949,
-        "cloudcover": 100,
-        "temperature": 6.6
-      },
-      {
-        "hour": 12,
-        "price": 4.3431,
-        "cloudcover": 100,
-        "temperature": 6.4
-      },
-      {
-        "hour": 13,
-        "price": 4.572,
-        "cloudcover": 99,
-        "temperature": 6.5
-      },
-      {
-        "hour": 14,
-        "price": 4.7382,
-        "cloudcover": 97,
-        "temperature": 6.3
-      },
-      {
-        "hour": 15,
-        "price": 4.9789,
-        "cloudcover": 98,
-        "temperature": 6.0
-      },
-      {
-        "hour": 16,
-        "price": 5.0923,
-        "cloudcover": 97,
-        "temperature": 5.3
-      },
-      {
-        "hour": 17,
-        "price": 5.2354,
-        "cloudcover": 97,
-        "temperature": 5.2
-      },
-      {
-        "hour": 18,
-        "price": 5.2973,
-        "cloudcover": 100,
-        "temperature": 4.9
-      },
-      {
-        "hour": 19,
-        "price": 5.2181,
-        "cloudcover": 100,
-        "temperature": 4.8
-      },
-      {
-        "hour": 20,
-        "price": 4.9349,
-        "cloudcover": 100,
-        "temperature": 4.5
-      },
-      {
-        "hour": 21,
-        "price": 4.5913,
-        "cloudcover": 100,
-        "temperature": 4.3
-      },
-      {
-        "hour": 22,
-        "price": 4.3966,
-        "cloudcover": 98,
-        "temperature": 4.2
-      },
-      {
-        "hour": 23,
-        "price": 3.9741,
-        "cloudcover": 100,
-        "temperature": 4.2
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-23",
     "hours": [
       {
         "hour": 0,
         "price": 4.4953,
         "cloudcover": 100,
-        "temperature": 4.1
+        "temperature": 4.2
       },
       {
         "hour": 1,
         "price": 4.1972,
         "cloudcover": 100,
-        "temperature": 4.0
+        "temperature": 3.9
       },
       {
         "hour": 2,
         "price": 4.0467,
         "cloudcover": 100,
-        "temperature": 3.9
+        "temperature": 3.8
       },
       {
         "hour": 3,
@@ -182,13 +33,13 @@
         "hour": 4,
         "price": 3.6235,
         "cloudcover": 100,
-        "temperature": 3.8
+        "temperature": 3.6
       },
       {
         "hour": 5,
         "price": 3.6579,
-        "cloudcover": 99,
-        "temperature": 3.6
+        "cloudcover": 100,
+        "temperature": 3.7
       },
       {
         "hour": 6,
@@ -200,7 +51,7 @@
         "hour": 7,
         "price": 4.4623,
         "cloudcover": 100,
-        "temperature": 3.7
+        "temperature": 3.6
       },
       {
         "hour": 8,
@@ -212,92 +63,96 @@
         "hour": 9,
         "price": 4.454,
         "cloudcover": 100,
-        "temperature": 3.7
+        "temperature": 3.8
       },
       {
         "hour": 10,
         "price": 4.3739,
-        "cloudcover": 100,
-        "temperature": 4.0
+        "cloudcover": 97,
+        "temperature": 4.3
       },
       {
         "hour": 11,
         "price": 4.151,
         "cloudcover": 100,
-        "temperature": 4.1
+        "temperature": 4.5
       },
       {
         "hour": 12,
         "price": 4.0973,
         "cloudcover": 100,
-        "temperature": 3.8
+        "temperature": 4.3
       },
       {
         "hour": 13,
         "price": 4.086,
-        "cloudcover": 100,
-        "temperature": 3.9
+        "cloudcover": 96,
+        "temperature": 4.1
       },
       {
         "hour": 14,
         "price": 4.1554,
-        "cloudcover": 98,
-        "temperature": 4.1
+        "cloudcover": 81,
+        "temperature": 4.4
       },
       {
         "hour": 15,
         "price": 3.934,
-        "cloudcover": 100,
-        "temperature": 4.2
+        "cloudcover": 94,
+        "temperature": 4.3
       },
       {
         "hour": 16,
         "price": 3.9257,
-        "cloudcover": 78,
-        "temperature": 3.4
+        "cloudcover": 89,
+        "temperature": 3.7
       },
       {
         "hour": 17,
         "price": 3.9868,
-        "cloudcover": 87,
-        "temperature": 2.6
+        "cloudcover": 99,
+        "temperature": 3.5
       },
       {
         "hour": 18,
         "price": 3.9856,
-        "cloudcover": 92,
-        "temperature": 2.8
+        "cloudcover": 100,
+        "temperature": 3.6
       },
       {
         "hour": 19,
         "price": 3.8187,
-        "cloudcover": 89,
-        "temperature": 2.8
+        "cloudcover": 94,
+        "temperature": 3.2
       },
       {
         "hour": 20,
         "price": 3.5269,
-        "cloudcover": 100,
-        "temperature": 2.7
+        "cloudcover": 98,
+        "temperature": 2.6
       },
       {
         "hour": 21,
         "price": 2.8855,
         "cloudcover": 100,
-        "temperature": 3.2
+        "temperature": 3.3
       },
       {
         "hour": 22,
         "price": 2.5351,
         "cloudcover": 100,
-        "temperature": 3.4
+        "temperature": 3.2
       },
       {
         "hour": 23,
         "price": 2.0968,
         "cloudcover": 100,
-        "temperature": 3.3
+        "temperature": 3.1
       }
     ]
+  },
+  "tomorrow": {
+    "date": "2026-12-24",
+    "hours": []
   }
 }
